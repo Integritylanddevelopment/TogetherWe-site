@@ -466,6 +466,7 @@ export default function Footer() {
         </div>
 
         <div className="legal">
+          <div className="split"><a href="https://linktr.ee/maukaaina">See all our sites &rarr; linktr.ee/maukaaina</a></div>
           <div className="split">
             <span>© {new Date().getFullYear()} TogetherWe Media Group LLC. All rights reserved.</span>
           </div>
