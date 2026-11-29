@@ -255,6 +255,7 @@ export default function ClientLayout({
             <div className="footer-legal">
               © 2025 TogetherWe Media Group LLC. All rights reserved.
             </div>
+            <div className="footer-legal"><a href="https://linktr.ee/maukaaina">See all our sites &rarr; linktr.ee/maukaaina</a></div>
           </div>
         </footer>
 
